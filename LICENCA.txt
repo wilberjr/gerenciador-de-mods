@@ -1,0 +1,14 @@
+Porteira
+Copyright (c) 2026 Wilber Júnior. Todos os direitos reservados.
+
+Você pode baixar e usar o programa de graça, para uso pessoal.
+
+Sem autorização por escrito do autor, não é permitido:
+- vender o programa ou cobrar pelo acesso a ele;
+- redistribuir o arquivo em outros sites, pacotes ou lojas (compartilhe o link oficial);
+- publicar versões modificadas ou usar o nome e o logo Porteira em outro programa.
+
+O programa é fornecido como está, sem garantia. Faça backup dos seus saves.
+
+A Porteira não tem ligação com a SCS Software nem com a GIANTS Software.
+Os componentes de terceiros seguem as licenças em LICENCAS-TERCEIROS.txt.
